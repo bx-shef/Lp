@@ -29,7 +29,7 @@
 - [Реквизиты, HTML](https://offer.bx-shef.by/legal/)
 - [Политика обработки персональных данных](https://license.bx-shef.by/privacy)
 - [Политика cookie](https://license.bx-shef.by/cookies)
-- [Оферта shef.cowork](https://license.bx-shef.by/offer/shef.toolsai-mcp), [соглашение](https://license.bx-shef.by/eula/shef.toolsai-mcp)
+- [Оферта Tools AI MCP](https://license.bx-shef.by/offer/shef.toolsai-mcp), [соглашение](https://license.bx-shef.by/eula/shef.toolsai-mcp)
 - [Оферта shef.toolsai](https://license.bx-shef.by/offer/shef.toolsai), [соглашение](https://license.bx-shef.by/eula/shef.toolsai)
 - ООО «БэИксШефБай» — партнёр «Битрикс24»; программы — разработка партнёра, не продукты компании «1С‑Битрикс»
 - [Конвертер валют](https://currency-converter.bx-shef.by/): бесплатный мини-инструмент
