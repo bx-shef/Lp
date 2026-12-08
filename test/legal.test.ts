@@ -28,6 +28,9 @@ describe('продавец и документы', () => {
     expect(urls).toHaveLength(2 + 4)
     for (const u of urls) expect(u).toMatch(/^https:\/\/license\.bx-shef\.by\/(privacy|cookies|offer\/[\w.-]+|eula\/[\w.-]+)$/)
     expect(PRODUCT_DOCS.map(p => p.offer.split('/').pop())).toEqual(['shef.toolsai-mcp', 'shef.toolsai'])
+    // Код карточки совпадает с кодом лицензии; MCP-сервер — Tools AI MCP (shef.cowork — другой продукт, чат).
+    expect(PRODUCT_DOCS.map(p => p.code)).toEqual(['shef.toolsai-mcp', 'shef.toolsai'])
+    expect(PRODUCT_DOCS[0]?.title.startsWith('Tools AI MCP')).toBe(true)
   })
 
   it('в исходниках сайта нет «ИП Шевчик» как продавца', () => {

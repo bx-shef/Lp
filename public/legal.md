@@ -26,7 +26,7 @@
 
 - [Политика обработки персональных данных](https://license.bx-shef.by/privacy)
 - [Политика использования cookie](https://license.bx-shef.by/cookies)
-- shef.cowork: [публичная оферта](https://license.bx-shef.by/offer/shef.toolsai-mcp), [лицензионное соглашение](https://license.bx-shef.by/eula/shef.toolsai-mcp)
+- Tools AI MCP: [публичная оферта](https://license.bx-shef.by/offer/shef.toolsai-mcp), [лицензионное соглашение](https://license.bx-shef.by/eula/shef.toolsai-mcp)
 - shef.toolsai: [публичная оферта](https://license.bx-shef.by/offer/shef.toolsai), [лицензионное соглашение](https://license.bx-shef.by/eula/shef.toolsai)
 
 ООО «БэИксШефБай» — партнёр «Битрикс24»; программы — разработка партнёра, не продукты компании «1С‑Битрикс».

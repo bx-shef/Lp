@@ -37,9 +37,9 @@ export interface ProductDocs {
 
 export const PRODUCT_DOCS: ProductDocs[] = [
   {
-    code: 'shef.cowork',
-    title: 'shef.cowork — AI‑агент для вашего бизнеса',
-    // Код приложения в сертификатах и на сервере лицензий — shef.toolsai-mcp.
+    code: 'shef.toolsai-mcp',
+    title: 'Tools AI MCP — MCP для Битрикс24',
+    // Код приложения в сертификатах и на сервере лицензий.
     offer: `${DOCS_BASE}/offer/shef.toolsai-mcp`,
     eula: `${DOCS_BASE}/eula/shef.toolsai-mcp`
   },
